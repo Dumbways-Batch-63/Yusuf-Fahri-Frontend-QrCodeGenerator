@@ -22,7 +22,7 @@ export default function LoginPage() {
   const router = useRouter();
 
   // Konfigurasi API
-  const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000/api/v1/auth/google-verify";
+  const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://backend-q-rcode.vercel.app/v1/auth/google-verify";
 
   const handleGoogleSuccess = async (credentialResponse: GoogleCredentialResponse) => {
     setLoading(true);

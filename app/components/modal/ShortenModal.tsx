@@ -12,7 +12,7 @@ import { Alert, AlertDescription } from "@/components/ui/alert";
 import ResultCard from "./ResultCard";
 
 // Ganti dengan Base URL API Express Anda!
-const API_URL = "http://localhost:4000/api/v1";
+const API_URL = "https://backend-q-rcode.vercel.app/api/v1";
 
 interface LinkData {
   shortUrl: string;

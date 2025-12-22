@@ -19,7 +19,7 @@ interface LinkItem {
   // tambahkan properti lain yang ada di model Prisma Anda jika perlu (misal: status, type)
 }
 
-const API_URL = "http://localhost:4000/api/v1";
+const API_URL = "https://backend-q-rcode.vercel.app/api/v1";
 
 export default function QrCodesPage() {
   const [links, setLinks] = useState([]);

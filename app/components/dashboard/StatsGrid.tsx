@@ -1,6 +1,6 @@
 "use client";
 import { Card, CardContent } from "@/components/ui/card";
-import { Activity, Link as LinkIcon, MousePointer2 } from "lucide-react";
+import { Link as LinkIcon, MousePointer2 } from "lucide-react";
 import { useEffect, useState } from "react";
 import axios from "axios";
 export default function StatsGrid() {
@@ -13,7 +13,7 @@ export default function StatsGrid() {
       if (!token) return;
 
       try {
-        const res = await axios.get("http://localhost:4000/api/v1/links", {
+        const res = await axios.get("https://backend-q-rcode.vercel.app/api/v1/links", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
